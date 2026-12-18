@@ -16,7 +16,7 @@
 
 <!-- Add a screenshot of the application here -->
 
-![TrailHunt application](docs/screenshots/main.png)
+
 
 ## Technologies
 
